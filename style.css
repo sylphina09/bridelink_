@@ -309,7 +309,7 @@ header h2 {
         max-width: 85%;
         height: 100vh;
         height: 100dvh;
-        background: white;
+        background: #800227;
         padding: 25px 20px;
         z-index: 300;
         overflow-y: auto;
@@ -332,8 +332,8 @@ header h2 {
     }
 
     #sidebar .register-link {
-        background: #800227;
-        color: white;
+        background: var(--gold);
+        color: #800227;
         text-align: center;
     }
 }
