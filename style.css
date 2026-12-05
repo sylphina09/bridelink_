@@ -300,7 +300,7 @@ header h2 {
     }
 
     /* SIDEBAR MUNCUL DARI KANAN */
-    #sidebar {
+   #sidebar {
         position: fixed;
         top: 0;
         right: -320px;
@@ -309,7 +309,7 @@ header h2 {
         max-width: 85%;
         height: 100vh;
         height: 100dvh;
-        background: #800227;
+        background: var(--dark-maroon);
         padding: 25px 20px;
         z-index: 300;
         overflow-y: auto;
@@ -317,27 +317,27 @@ header h2 {
         box-shadow: -5px 0 20px rgba(0,0,0,0.15);
     }
 
-    #sidebar.active {
+
+     #sidebar.active {
         right: 0;
         left: auto;
     }
 
     #sidebar a {
-        color: #421A25;
+        color: white;
     }
 
     #sidebar a:hover {
-        background: #FFF3F3;
-        color: #800227;
+        background: #96344F;
+        color: var(--gold);
     }
 
     #sidebar .register-link {
         background: var(--gold);
-        color: #800227;
+        color: var(--dark-maroon);
         text-align: center;
     }
 }
-
 /* NAVBAR */
 .navbar {
     position: absolute;
