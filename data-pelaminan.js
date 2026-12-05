@@ -79,7 +79,7 @@ const PELAMINAN = [
         harga: 18000000,
         foto: "pelaminan-5.jpg",
         detail: "detail.html?id=5",
-        booked: []
+          booked: ["2026-12-21", "2026-12-7", "2026-12-14", "2026-12-28"]
     },
     {
         id: 6,
@@ -92,7 +92,7 @@ const PELAMINAN = [
         harga: 35000000,
         foto: "pelaminan-6.jpg",
        detail: "detail.html?id=6",
-        booked: ["2026-12-12", "2026-12-26"]
+           booked: ["2026-12-21", "2026-12-7", "2026-12-14", "2026-12-28"]
     },
     {
         id: 7,
@@ -131,7 +131,7 @@ const PELAMINAN = [
         harga: 27000000,
         foto: "pelaminan-9.jpg",
       detail: "detail.html?id=9",
-        booked: []
+           booked: ["2026-12-21", "2026-12-7", "2026-12-14", "2026-12-28"]
     },
     {
         id: 10,
@@ -144,7 +144,7 @@ const PELAMINAN = [
         harga: 7500000,
         foto: "pelaminan-10.jpg",
         detail: "detail.html?id=10",
-        booked: []
+           booked: ["2026-12-21", "2026-12-7", "2026-12-14", "2026-12-28"]
     },
     {
         id: 11,
@@ -157,7 +157,7 @@ const PELAMINAN = [
         harga: 22000000,
         foto: "pelaminan-11.jpg",
         detail: "detail.html?id=11",
-        booked: ["2026-12-19"]
+           booked: ["2026-12-21", "2026-12-7", "2026-12-14", "2026-12-28"]
     },
     {
         id: 12,
@@ -170,7 +170,7 @@ const PELAMINAN = [
         harga: 13500000,
         foto: "pelaminan-12.jpg",
         detail: "detail.html?id=12",
-        booked: []
+           booked: ["2026-12-21", "2026-12-7", "2026-12-14", "2026-12-28"]
     },
     {
         id: 13,
@@ -183,7 +183,7 @@ const PELAMINAN = [
         harga: 42000000,
         foto: "pelaminan-13.jpg",
         detail: "detail.html?id=13",
-        booked: ["2026-12-20", "2026-12-27"]
+        booked: ["2026-12-21", "2026-12-7", "2026-12-14", "2026-12-28"]
     },
     {
         id: 14,
@@ -196,7 +196,7 @@ const PELAMINAN = [
         harga: 16500000,
         foto: "pelaminan-14.jpg",
        detail: "detail.html?id=14",
-        booked: []
+          booked: ["2026-12-21", "2026-12-7", "2026-12-14", "2026-12-28"]
     },
     {
         id: 15,
@@ -222,6 +222,6 @@ const PELAMINAN = [
         harga: 6500000,
         foto: "pelaminan-16.jpg",
        detail: "detail.html?id=16",
-        booked: []
+           booked: ["2026-12-21", "2026-12-7", "2026-12-14", "2026-12-28"]
     }
 ];
