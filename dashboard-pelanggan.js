@@ -1,17 +1,6 @@
 document.addEventListener("DOMContentLoaded", function () {
 
-    /* ========= DATA CONTOH =========
-       Ganti dengan data dari backend nanti. */
-    const pelaminan = [
-        { id: 1, nama: "Pelaminan Jasmine",    kota: "Palembang",    harga: 10000000, rating: 4.9, ulasan: 1234, foto: "pelaminan-1.jpg" },
-        { id: 2, nama: "Telaga Wedding Decor", kota: "Palembang",    harga: 7000000,  rating: 4.9, ulasan: 1432, foto: "pelaminan-2.jpg" },
-        { id: 3, nama: "Sylphina's Wedding",   kota: "Palembang",    harga: 20000000, rating: 4.9, ulasan: 1234, foto: "pelaminan-3.jpg" },
-        { id: 4, nama: "Pelaminan Jasmine",    kota: "Palembang",    harga: 5000000,  rating: 4.9, ulasan: 1234, foto: "pelaminan-4.jpg" },
-        { id: 5, nama: "Dream Wedding",        kota: "Prabumulih",   harga: 8500000,  rating: 4.8, ulasan: 980,  foto: "pelaminan-5.jpg" },
-        { id: 6, nama: "Pelaminan Jasmine",    kota: "Palembang",    harga: 12000000, rating: 4.9, ulasan: 1234, foto: "pelaminan-6.jpg" },
-        { id: 7, nama: "Pelaminan Jasmine",    kota: "Lubuklinggau", harga: 6500000,  rating: 4.7, ulasan: 760,  foto: "pelaminan-7.jpg" },
-        { id: 8, nama: "Pelaminan Jasmine",    kota: "Indralaya",    harga: 9000000,  rating: 4.9, ulasan: 1234, foto: "pelaminan-8.jpg" }
-    ];
+   const pelaminan = PELAMINAN;
 
     /* ========= NAMA PENGGUNA =========
        Sementara diisi manual. Nanti ambil dari backend / sesi login. */
@@ -53,23 +42,35 @@ document.addEventListener("DOMContentLoaded", function () {
     const empty = document.getElementById("recoEmpty");
     const resetBtn = document.getElementById("resetBtn");
 
-    function cardHTML(p) {
-        return (
-            '<a class="card" href="detail-pelaminan.html?id=' + p.id + '">' +
-                '<div class="card-photo"><img src="' + p.foto + '" alt="' + p.nama + '" loading="lazy"></div>' +
-                '<h3>' + p.nama + '</h3>' +
-                '<div class="card-rating"><span class="star">★</span> ' +
-                    p.rating.toString().replace(".", ",") +
-                    ' <small>(' + p.ulasan + ' ulasan)</small></div>' +
-                '<div class="card-loc">' +
-                    '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>' +
-                    p.kota +
-                '</div>' +
-                '<div class="card-price">' + rupiah(p.harga) + '</div>' +
-            '</a>'
-        );
-    }
+   function cardHTML(p) {
+    return `
+        <a class="card" href="detail.html?id=${p.id}">
+            <div class="card-photo">
+                <img src="${p.foto}" alt="${p.nama}" loading="lazy">
+            </div>
 
+            <h3>${p.nama}</h3>
+
+            <div class="card-rating">
+                <span class="star">★</span>
+                ${p.rating.toString().replace(".", ",")}
+                <small>(${p.ulasan.toLocaleString("id-ID")} ulasan)</small>
+            </div>
+
+            <div class="card-loc">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/>
+                    <circle cx="12" cy="9.5" r="2.5"/>
+                </svg>
+                ${p.lokasi}, Palembang
+            </div>
+
+            <div class="card-price">
+                ${rupiah(p.harga)}
+            </div>
+        </a>
+    `;
+}
     function render(list) {
         grid.innerHTML = list.map(cardHTML).join("");
         empty.hidden = list.length > 0;
